@@ -1,0 +1,53 @@
+# ==========================================
+# Xcode & Swift Project Gitignore Template
+# ==========================================
+
+# Xcode user-specific settings (Window layouts, open files, diagnostics)
+userdata/
+xcuserdata/
+
+# Xcode build artifacts and derived data
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Architecture and profiling outputs
+*.profraw
+*.profdata
+*.xctest
+
+# Swift Playgrounds timelines and internal workspaces
+timeline.xctimeline
+playground.xcworkspace
+
+# ==========================================
+# Package Managers & Dependencies
+# ==========================================
+
+# Swift Package Manager (SPM)
+# Un-comment the line below if you want to avoid checking in SPM dependency source code
+# .build/
+
+# CocoaPods
+# It is generally recommended to keep Pods/ out of source control if you run 'pod install' locally
+Pods/
+*.xcworkspace
+
+# Carthage
+# Exclude Carthage build directories
+Carthage/Build/
+
+# ==========================================
+# macOS System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+._*
+.Spotlight-V100
+.Trashes
+

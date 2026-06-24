@@ -1,0 +1,677 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CEB7CC2F2FEC63A900228C75 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC2E2FEC63A900228C75 /* AppDelegate.m */; };
+		CEB7CC322FEC63A900228C75 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC312FEC63A900228C75 /* SceneDelegate.m */; };
+		CEB7CC352FEC63A900228C75 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC342FEC63A900228C75 /* ViewController.m */; };
+		CEB7CC382FEC63A900228C75 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CEB7CC362FEC63A900228C75 /* Main.storyboard */; };
+		CEB7CC3A2FEC63AD00228C75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CEB7CC392FEC63AD00228C75 /* Assets.xcassets */; };
+		CEB7CC3D2FEC63AD00228C75 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CEB7CC3B2FEC63AD00228C75 /* LaunchScreen.storyboard */; };
+		CEB7CC402FEC63AD00228C75 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC3F2FEC63AD00228C75 /* main.m */; };
+		CEB7CC442FEC63AD00228C75 /* CoreMotion Collector WatchKit App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = CEB7CC432FEC63AD00228C75 /* CoreMotion Collector WatchKit App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CEB7CC4A2FEC63AD00228C75 /* Interface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CEB7CC482FEC63AD00228C75 /* Interface.storyboard */; };
+		CEB7CC4C2FEC63AD00228C75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CEB7CC4B2FEC63AD00228C75 /* Assets.xcassets */; };
+		CEB7CC522FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = CEB7CC512FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CEB7CC582FEC63AE00228C75 /* InterfaceController.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC572FEC63AE00228C75 /* InterfaceController.m */; };
+		CEB7CC5B2FEC63AE00228C75 /* ExtensionDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC5A2FEC63AE00228C75 /* ExtensionDelegate.m */; };
+		CEB7CC5E2FEC63AE00228C75 /* ComplicationController.m in Sources */ = {isa = PBXBuildFile; fileRef = CEB7CC5D2FEC63AE00228C75 /* ComplicationController.m */; };
+		CEB7CC602FEC63AE00228C75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CEB7CC5F2FEC63AE00228C75 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CEB7CC452FEC63AD00228C75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEB7CC222FEC63A900228C75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CEB7CC422FEC63AD00228C75;
+			remoteInfo = "CoreMotion Collector WatchKit App";
+		};
+		CEB7CC532FEC63AE00228C75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEB7CC222FEC63A900228C75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CEB7CC502FEC63AE00228C75;
+			remoteInfo = "CoreMotion Collector WatchKit Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CEB7CC672FEC63AE00228C75 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CEB7CC522FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB7CC6B2FEC63AE00228C75 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				CEB7CC442FEC63AD00228C75 /* CoreMotion Collector WatchKit App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CEB7CC2A2FEC63A900228C75 /* CoreMotion Collector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CoreMotion Collector.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEB7CC2D2FEC63A900228C75 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		CEB7CC2E2FEC63A900228C75 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		CEB7CC302FEC63A900228C75 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		CEB7CC312FEC63A900228C75 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		CEB7CC332FEC63A900228C75 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		CEB7CC342FEC63A900228C75 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		CEB7CC372FEC63A900228C75 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		CEB7CC392FEC63AD00228C75 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CEB7CC3C2FEC63AD00228C75 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		CEB7CC3E2FEC63AD00228C75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CEB7CC3F2FEC63AD00228C75 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		CEB7CC432FEC63AD00228C75 /* CoreMotion Collector WatchKit App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CoreMotion Collector WatchKit App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEB7CC492FEC63AD00228C75 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Interface.storyboard; sourceTree = "<group>"; };
+		CEB7CC4B2FEC63AD00228C75 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CEB7CC512FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "CoreMotion Collector WatchKit Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEB7CC562FEC63AE00228C75 /* InterfaceController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InterfaceController.h; sourceTree = "<group>"; };
+		CEB7CC572FEC63AE00228C75 /* InterfaceController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InterfaceController.m; sourceTree = "<group>"; };
+		CEB7CC592FEC63AE00228C75 /* ExtensionDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ExtensionDelegate.h; sourceTree = "<group>"; };
+		CEB7CC5A2FEC63AE00228C75 /* ExtensionDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ExtensionDelegate.m; sourceTree = "<group>"; };
+		CEB7CC5C2FEC63AE00228C75 /* ComplicationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ComplicationController.h; sourceTree = "<group>"; };
+		CEB7CC5D2FEC63AE00228C75 /* ComplicationController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ComplicationController.m; sourceTree = "<group>"; };
+		CEB7CC5F2FEC63AE00228C75 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CEB7CC612FEC63AE00228C75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CEB7CC272FEC63A900228C75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB7CC4E2FEC63AE00228C75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CEB7CC212FEC63A900228C75 = {
+			isa = PBXGroup;
+			children = (
+				CEB7CC2C2FEC63A900228C75 /* CoreMotion Collector */,
+				CEB7CC472FEC63AD00228C75 /* CoreMotion Collector WatchKit App */,
+				CEB7CC552FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension */,
+				CEB7CC2B2FEC63A900228C75 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CEB7CC2B2FEC63A900228C75 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CEB7CC2A2FEC63A900228C75 /* CoreMotion Collector.app */,
+				CEB7CC432FEC63AD00228C75 /* CoreMotion Collector WatchKit App.app */,
+				CEB7CC512FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CEB7CC2C2FEC63A900228C75 /* CoreMotion Collector */ = {
+			isa = PBXGroup;
+			children = (
+				CEB7CC2D2FEC63A900228C75 /* AppDelegate.h */,
+				CEB7CC2E2FEC63A900228C75 /* AppDelegate.m */,
+				CEB7CC302FEC63A900228C75 /* SceneDelegate.h */,
+				CEB7CC312FEC63A900228C75 /* SceneDelegate.m */,
+				CEB7CC332FEC63A900228C75 /* ViewController.h */,
+				CEB7CC342FEC63A900228C75 /* ViewController.m */,
+				CEB7CC362FEC63A900228C75 /* Main.storyboard */,
+				CEB7CC392FEC63AD00228C75 /* Assets.xcassets */,
+				CEB7CC3B2FEC63AD00228C75 /* LaunchScreen.storyboard */,
+				CEB7CC3E2FEC63AD00228C75 /* Info.plist */,
+				CEB7CC3F2FEC63AD00228C75 /* main.m */,
+			);
+			path = "CoreMotion Collector";
+			sourceTree = "<group>";
+		};
+		CEB7CC472FEC63AD00228C75 /* CoreMotion Collector WatchKit App */ = {
+			isa = PBXGroup;
+			children = (
+				CEB7CC482FEC63AD00228C75 /* Interface.storyboard */,
+				CEB7CC4B2FEC63AD00228C75 /* Assets.xcassets */,
+			);
+			path = "CoreMotion Collector WatchKit App";
+			sourceTree = "<group>";
+		};
+		CEB7CC552FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension */ = {
+			isa = PBXGroup;
+			children = (
+				CEB7CC562FEC63AE00228C75 /* InterfaceController.h */,
+				CEB7CC572FEC63AE00228C75 /* InterfaceController.m */,
+				CEB7CC592FEC63AE00228C75 /* ExtensionDelegate.h */,
+				CEB7CC5A2FEC63AE00228C75 /* ExtensionDelegate.m */,
+				CEB7CC5C2FEC63AE00228C75 /* ComplicationController.h */,
+				CEB7CC5D2FEC63AE00228C75 /* ComplicationController.m */,
+				CEB7CC5F2FEC63AE00228C75 /* Assets.xcassets */,
+				CEB7CC612FEC63AE00228C75 /* Info.plist */,
+			);
+			path = "CoreMotion Collector WatchKit Extension";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CEB7CC292FEC63A900228C75 /* CoreMotion Collector */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEB7CC6C2FEC63AE00228C75 /* Build configuration list for PBXNativeTarget "CoreMotion Collector" */;
+			buildPhases = (
+				CEB7CC262FEC63A900228C75 /* Sources */,
+				CEB7CC272FEC63A900228C75 /* Frameworks */,
+				CEB7CC282FEC63A900228C75 /* Resources */,
+				CEB7CC6B2FEC63AE00228C75 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CEB7CC462FEC63AD00228C75 /* PBXTargetDependency */,
+			);
+			name = "CoreMotion Collector";
+			productName = "CoreMotion Collector";
+			productReference = CEB7CC2A2FEC63A900228C75 /* CoreMotion Collector.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CEB7CC422FEC63AD00228C75 /* CoreMotion Collector WatchKit App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEB7CC682FEC63AE00228C75 /* Build configuration list for PBXNativeTarget "CoreMotion Collector WatchKit App" */;
+			buildPhases = (
+				CEB7CC412FEC63AD00228C75 /* Resources */,
+				CEB7CC672FEC63AE00228C75 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CEB7CC542FEC63AE00228C75 /* PBXTargetDependency */,
+			);
+			name = "CoreMotion Collector WatchKit App";
+			productName = "CoreMotion Collector WatchKit App";
+			productReference = CEB7CC432FEC63AD00228C75 /* CoreMotion Collector WatchKit App.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		CEB7CC502FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEB7CC642FEC63AE00228C75 /* Build configuration list for PBXNativeTarget "CoreMotion Collector WatchKit Extension" */;
+			buildPhases = (
+				CEB7CC4D2FEC63AE00228C75 /* Sources */,
+				CEB7CC4E2FEC63AE00228C75 /* Frameworks */,
+				CEB7CC4F2FEC63AE00228C75 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CoreMotion Collector WatchKit Extension";
+			productName = "CoreMotion Collector WatchKit Extension";
+			productReference = CEB7CC512FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CEB7CC222FEC63A900228C75 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					CEB7CC292FEC63A900228C75 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+					CEB7CC422FEC63AD00228C75 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+					CEB7CC502FEC63AE00228C75 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+				};
+			};
+			buildConfigurationList = CEB7CC252FEC63A900228C75 /* Build configuration list for PBXProject "CoreMotion Collector" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CEB7CC212FEC63A900228C75;
+			productRefGroup = CEB7CC2B2FEC63A900228C75 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CEB7CC292FEC63A900228C75 /* CoreMotion Collector */,
+				CEB7CC422FEC63AD00228C75 /* CoreMotion Collector WatchKit App */,
+				CEB7CC502FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CEB7CC282FEC63A900228C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEB7CC3D2FEC63AD00228C75 /* LaunchScreen.storyboard in Resources */,
+				CEB7CC3A2FEC63AD00228C75 /* Assets.xcassets in Resources */,
+				CEB7CC382FEC63A900228C75 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB7CC412FEC63AD00228C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEB7CC4C2FEC63AD00228C75 /* Assets.xcassets in Resources */,
+				CEB7CC4A2FEC63AD00228C75 /* Interface.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB7CC4F2FEC63AE00228C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEB7CC602FEC63AE00228C75 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CEB7CC262FEC63A900228C75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEB7CC352FEC63A900228C75 /* ViewController.m in Sources */,
+				CEB7CC2F2FEC63A900228C75 /* AppDelegate.m in Sources */,
+				CEB7CC402FEC63AD00228C75 /* main.m in Sources */,
+				CEB7CC322FEC63A900228C75 /* SceneDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB7CC4D2FEC63AE00228C75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEB7CC5E2FEC63AE00228C75 /* ComplicationController.m in Sources */,
+				CEB7CC5B2FEC63AE00228C75 /* ExtensionDelegate.m in Sources */,
+				CEB7CC582FEC63AE00228C75 /* InterfaceController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CEB7CC462FEC63AD00228C75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CEB7CC422FEC63AD00228C75 /* CoreMotion Collector WatchKit App */;
+			targetProxy = CEB7CC452FEC63AD00228C75 /* PBXContainerItemProxy */;
+		};
+		CEB7CC542FEC63AE00228C75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CEB7CC502FEC63AE00228C75 /* CoreMotion Collector WatchKit Extension */;
+			targetProxy = CEB7CC532FEC63AE00228C75 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		CEB7CC362FEC63A900228C75 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CEB7CC372FEC63A900228C75 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		CEB7CC3B2FEC63AD00228C75 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CEB7CC3C2FEC63AD00228C75 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		CEB7CC482FEC63AD00228C75 /* Interface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CEB7CC492FEC63AD00228C75 /* Base */,
+			);
+			name = Interface.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		CEB7CC622FEC63AE00228C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		CEB7CC632FEC63AE00228C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+			};
+			name = Release;
+		};
+		CEB7CC652FEC63AE00228C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "CoreMotion Collector WatchKit Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "CoreMotion Collector WatchKit Extension";
+				INFOPLIST_KEY_CLKComplicationPrincipalClass = ComplicationController;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKExtensionDelegateClassName = ExtensionDelegate;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.eu.manekineko.ios.CoreMotion-Collector.watchkitapp.watchkitextension";
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Debug;
+		};
+		CEB7CC662FEC63AE00228C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "CoreMotion Collector WatchKit Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "CoreMotion Collector WatchKit Extension";
+				INFOPLIST_KEY_CLKComplicationPrincipalClass = ComplicationController;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKExtensionDelegateClassName = ExtensionDelegate;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.eu.manekineko.ios.CoreMotion-Collector.watchkitapp.watchkitextension";
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Release;
+		};
+		CEB7CC692FEC63AE00228C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IBSC_MODULE = CoreMotion_Collector_WatchKit_Extension;
+				INFOPLIST_KEY_CFBundleDisplayName = "CoreMotion Collector WatchKit App";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "org.eu.manekineko.ios.CoreMotion-Collector";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.eu.manekineko.ios.CoreMotion-Collector.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Debug;
+		};
+		CEB7CC6A2FEC63AE00228C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IBSC_MODULE = CoreMotion_Collector_WatchKit_Extension;
+				INFOPLIST_KEY_CFBundleDisplayName = "CoreMotion Collector WatchKit App";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "org.eu.manekineko.ios.CoreMotion-Collector";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.eu.manekineko.ios.CoreMotion-Collector.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Release;
+		};
+		CEB7CC6D2FEC63AE00228C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "CoreMotion Collector/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.eu.manekineko.ios.CoreMotion-Collector";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CEB7CC6E2FEC63AE00228C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "CoreMotion Collector/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.eu.manekineko.ios.CoreMotion-Collector";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CEB7CC252FEC63A900228C75 /* Build configuration list for PBXProject "CoreMotion Collector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB7CC622FEC63AE00228C75 /* Debug */,
+				CEB7CC632FEC63AE00228C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEB7CC642FEC63AE00228C75 /* Build configuration list for PBXNativeTarget "CoreMotion Collector WatchKit Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB7CC652FEC63AE00228C75 /* Debug */,
+				CEB7CC662FEC63AE00228C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEB7CC682FEC63AE00228C75 /* Build configuration list for PBXNativeTarget "CoreMotion Collector WatchKit App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB7CC692FEC63AE00228C75 /* Debug */,
+				CEB7CC6A2FEC63AE00228C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEB7CC6C2FEC63AE00228C75 /* Build configuration list for PBXNativeTarget "CoreMotion Collector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB7CC6D2FEC63AE00228C75 /* Debug */,
+				CEB7CC6E2FEC63AE00228C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CEB7CC222FEC63A900228C75 /* Project object */;
+}
